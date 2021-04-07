@@ -1,7 +1,7 @@
 # Algemene informatie over Darice 
 
 De persoon waar ik een demo voor mag maken is Darice da Cuba, ze is een frontend-developer en focust op toegankelijkheid en inclusiviteit. Darice is op later leeftijd doof geworden, en kan zich dus wel geluid herinneren. Bij de testen is een typetolk aanwezig.
-
+ 
 # Voorbereiding testen 📚:
 
 *Testen op woensdag 7 april 14:00*
@@ -41,8 +41,10 @@ Andere demo's die de andere gemaakt hadden:
 [Alle demo's bekijken](https://nathanneelis.github.io/human-centered-design-2021/sprekers/index.html)
 
 # Tijdens testen 
-We hebben ons van te voren netjes voorgesteld.
+We hebben ons van te voren netjes voorgesteld. 
 
 *Als eerst vertelt Darice kort wie ze is en wat ze doet.* Darice is op haar 19de naar Nederland gekomen en werd vanaf jonge leeftijd slechthorend en op latere leeftijd doof. Ze weet nog wel hoe geluid was. Ze heeft geen speciaal onderwijs gevolgd toen ze jong was.
 
 # Test resultaten
+
+conclusie
