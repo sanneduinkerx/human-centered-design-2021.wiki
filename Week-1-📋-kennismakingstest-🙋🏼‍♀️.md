@@ -1,5 +1,6 @@
 # Algemene informatie over Darice 
 
+De persoon waar ik een demo voor mag maken is Darice da Cuba, ze is een frontend-developer en focust op toegankelijkheid en inclusiviteit. Darice is op later leeftijd doof geworden, en kan zich dus wel geluid herinneren. Bij de testen is een typetolk aanwezig.
 
 # Voorbereiding testen 📚:
 
