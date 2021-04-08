@@ -25,7 +25,9 @@ Nederlandse podcasts hebben vaak geen transcript, maar **Vasilis** ([webmaterial
 
 Een bekende schrijver heeft een podcast en die heeft ook vaak gasten dat leest ze wel. Het duurt wel lang voordat dat transcript online staat maar als ze geïnvesteerd is in een podcast en de gastsprekers, kan ze daar wel opwachten.
 
-Ze vertelt ook over **Damn, Honey** ([www.damnhoney.nl](https://www.damnhoney.nl/podcast/)) een podcast over feminisme en de politiek, dit las ze dan op de website omdat die een transcript hebben.
+Ze vertelt ook over **Damn, Honey** ([www.damnhoney.nl](https://www.damnhoney.nl/podcast/)) een podcast over feminisme en de politiek, dit las ze dan op de website omdat die een transcript hebben. 
+
+
 
 ## Testresultaten Demo
 
