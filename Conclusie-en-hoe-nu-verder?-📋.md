@@ -11,6 +11,7 @@ De test ging erg goed en ik heb veel inzichten kunnen halen uit de kennismakings
 - Fijne lettergrootte: 22px met interlinie 33px en sans-serif
 - Fijne leesbreedte: 65 characters, 600px
 - Geen bewerkte transcripts, wil wel humaan blijven, elk mens maakt fouten en dat is juist leuk om te lezen. Voelt echt.
+- Gebruikt macbook en telefoon 50/50 als ze een transcript leest.
 - Darice gebruikt Firefox, dus ik test mijn ontwerp in firefox en ook de telefoon formaat van Darice, oppo reno 2.
 
 # Hoe nu verder 🤓
