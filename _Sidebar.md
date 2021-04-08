@@ -1,6 +1,10 @@
 ## Week 1
 
-   [Kenningsmakingstest 🙋🏼‍♀️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Week-1-%F0%9F%93%8B-kennismakingstest-%F0%9F%99%8B%F0%9F%8F%BC%E2%80%8D%E2%99%80%EF%B8%8F)
+[Voorbereiding Test 📚](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Voorbereiding-Test-%F0%9F%93%9A)
+
+[De Kenningsmakingstest🙋🏼‍♀️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/kennismakingstest-%F0%9F%99%8B%F0%9F%8F%BC%E2%80%8D%E2%99%80%EF%B8%8F)
+
+[Conclusie Test en hoe verder? 📋](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-hoe-nu-verder%3F-%F0%9F%93%8B)
 
 [Onderzoek 🕵🏼‍♀️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Onderzoek)
 
