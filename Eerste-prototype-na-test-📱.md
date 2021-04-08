@@ -5,4 +5,4 @@
 ## Prototype:
 img here
 
-Vind [hier](sanneduinkerx.github.io/human-centered-design-2021/podcast-v1/) het prototype van deze week
+Vind [hier](https://sanneduinkerx.github.io/human-centered-design-2021/Podcast-v1/) het prototype van deze week
