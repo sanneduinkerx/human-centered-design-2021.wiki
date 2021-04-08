@@ -21,8 +21,8 @@ Mijn volgende stap is eerst een profiel van Darice opzetten, zodat ik een overzi
 ## To Do list:
 
 - [X] Profiel Darice
-- [ ] Onderzoek naar transcripts
+- [X] Onderzoek naar transcripts
 - [ ] Goede voorbeelden van visuele hiërarchie
 - [ ] Goede leesbare fonts
-- [ ] Schetsen van ideeën
+- [X] Schetsen van ideeën
 - [ ] Eerste ontwerp online maken 
