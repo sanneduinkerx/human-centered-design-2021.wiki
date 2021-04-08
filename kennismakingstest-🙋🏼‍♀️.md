@@ -39,11 +39,6 @@ Ze vertelt ook over **Damn, Honey** ([www.damnhoney.nl](https://www.damnhoney.nl
 
 ### Test 5:
 
-## Conclusie Test
-
-### Belangrijkste bevindingwen
-
-# Hoe nu verder
 
 
 
