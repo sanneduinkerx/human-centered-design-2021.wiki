@@ -31,11 +31,26 @@ De verschillende ideeën/aannames hebben we opgezet tot kleine demo's, ik heb sa
 
 <img width="900" alt="spreker visueel" src="https://user-images.githubusercontent.com/60745348/113883083-21b4a780-97be-11eb-8a53-07bf3a5f8eb8.png">
 
-Andere demo's die de andere gemaakt hadden:
-- Font & Size aanpassen met slider in een transcript
+### De demo's die de andere gemaakt hadden:
+- Font & Size aanpassen met slider in een transcript (Nathan N):
 
-- Emotie met tekst en kleuren
-- Tekst per pagina, hoeveel, hoe breed
-- Met animatie, stuk voor stuk een woord laten zien met accentueren van bepaalde woorden.
+<img width="900" alt="Screenshot 2021-04-07 at 17 25 44" src="https://user-images.githubusercontent.com/60745348/114001355-27f96100-985c-11eb-9f4b-9e115b34cd19.png">
 
-[Alle demo's bekijken](https://nathanneelis.github.io/human-centered-design-2021/sprekers/index.html)
+- Emotie met tekst en kleuren (Rick):
+
+<img width="900" alt="Screenshot 2021-04-07 at 17 25 25" src="https://user-images.githubusercontent.com/60745348/114001424-35aee680-985c-11eb-8f07-2208304e31ec.png">
+
+<img width="900" alt="Screenshot 2021-04-07 at 17 25 36" src="https://user-images.githubusercontent.com/60745348/114001442-38a9d700-985c-11eb-8da8-18764d3ef8b9.png">
+
+
+- Tekst per pagina, hoeveel, hoe breed (Nathan B):
+
+<img width="900" alt="Screenshot 2021-04-07 at 17 25 49" src="https://user-images.githubusercontent.com/60745348/114001570-5bd48680-985c-11eb-8392-8d7bf4f250f7.png">
+
+
+- Met animatie, stuk voor stuk een woord laten zien met accentueren van bepaalde woorden. (Mohammed):
+
+<img width="900" alt="Screenshot 2021-04-07 at 17 25 56" src="https://user-images.githubusercontent.com/60745348/114001709-773f9180-985c-11eb-878b-2d6732b673e4.png">
+
+[Demo's bekijken](https://nathanneelis.github.io/human-centered-design-2021/sprekers/index.html)
+
