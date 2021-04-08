@@ -1,6 +1,4 @@
 # De Test 
-We hebben ons van te voren netjes voorgesteld. 
-
 ## Wie is Darice? 😊
 
 *Als eerst vertelt Darice kort wie ze is en wat ze doet.* Darice is nu 39 jaar, op haar 19de is ze naar Nederland gekomen en werd vanaf jonge leeftijd slechthorend en op latere leeftijd doof. Ze weet nog wel hoe geluid was. Ze heeft geen speciaal onderwijs gevolgd toen ze jong was. Toen ze ging studeren was het vooral veel zelfstudie. Ze werd ziek toen ze ouder werd en moest medicijnen slikken, waardoor ze volledig doof werd. Ze heeft een scrhijftolk die ook aanwezig is bij de testen, ze leest dus onze antwoorden via een programma. Nederlands is niet haar moedertaal. Darice is een Frontend Developer en werkt met SQL, Wordpress, PHP, CSS en focust op accessibility en inclusive design.
