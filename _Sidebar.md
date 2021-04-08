@@ -6,9 +6,9 @@
 
 [Conclusie Test en hoe verder? 📋](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-hoe-nu-verder%3F-%F0%9F%93%8B)
 
-[Verder Onderzoek? 🕵🏼‍♀️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Onderzoek)
-
 [Eerste prototype na de test 📱](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Eerste-prototype-na-test-%F0%9F%93%B1)
+
+[Verder Onderzoek? 🕵🏼‍♀️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Onderzoek)
 
 ## Week 2
 
