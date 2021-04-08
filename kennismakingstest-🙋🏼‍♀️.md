@@ -61,7 +61,7 @@ Emoties bij podcast, wordt vaak tussen haakjes erachter gezet. Het kan ook met e
 
 Darice geeft aan dat ze het fijner vind zonder foto's, ze probeert het uit en drukt op de knop om de foto's te bekijken. Maar vind zelf zonder foto's want minder druk. Anders leiden de foto's te veel af. 
 
-foto van test
+<img width="900" alt="Screenshot 2021-04-08 at 13 37 03" src="https://user-images.githubusercontent.com/60745348/114020210-a27fac00-986f-11eb-9730-b462f9ec90fd.png">
 
 Wat ze wel zei was dat ze de blokken rond de verschillende teksten lekkerder vond lezen. Hierdoor is er meer overzicht en niet 1 lap tekst onder elkaar. 
 
@@ -69,7 +69,7 @@ Wat ze wel zei was dat ze de blokken rond de verschillende teksten lekkerder von
 
 Hier kon Darice aangeven wat ze zelf fijn vind om te lezen. Zelf vind ze de letter grootte 22px en de interlinie 33 px fijn. En de lettertype San-serif vind ze makkelijk lezen. 
 
-img van test
+<img width="900" alt="Screenshot 2021-04-08 at 13 35 19" src="https://user-images.githubusercontent.com/60745348/114020227-a6abc980-986f-11eb-817e-a3004b902448.png">
 
 Darice vind het juist leuk als je zelf de tekst kan instellen en het zou ook leuk zijn als he dark mode gebruikt, zodat je 's avonds ook prettig kan lezen.
 
@@ -77,7 +77,8 @@ Darice vind het juist leuk als je zelf de tekst kan instellen en het zou ook leu
 
 Darice geeft hier aan dat ze 65 characters het beste vind want de hele breedte is niet zo fijn lezen. En zegt ook dat 600px als breedte misschien het beste is. 
 
-img test
+<img width="900" alt="Screenshot 2021-04-08 at 13 36 11" src="https://user-images.githubusercontent.com/60745348/114020234-a8758d00-986f-11eb-864e-cf46f89dbe8f.png">
+
 
 ### Test 5: Animatie
 
