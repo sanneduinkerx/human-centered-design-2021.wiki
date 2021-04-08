@@ -57,19 +57,36 @@ Darice vond het idee leuk om met kleuren te werken. Ze geeft als tip dat de naam
 
 Ook gaf ze aan als mensen over website praten, om meteen **de link** in de transcript zetten, normaal staat dat onderaan. En accentueren is goed met kleur en overzicht. De link maakt het ook beetje interactief.
 
+Emoties bij podcast, wordt vaak tussen haakjes erachter gezet. Het kan ook met emoticons maar hier is geen API voor. Darice geeft aan dat het wel tof zou zijn maar je ziet het niet vaak, dus je zou moeten uitleggen waarom je emojis hebt gebruikt, en dat dat dus is om emoties aan te geven. 
 
+### Test 2: Spreker visualisatie
 
-Emoties, bij boos of verheven stem -> Tussen haakjes staat dan vaak de emotie in transcript. Emoticons voor boos gebruiken, om toon aan te geven. Maar dat is niet standaard in transcript. Normaal tussen haakjes.
+Darice geeft aan dat ze het fijner vind zonder foto's, ze probeert het uit en drukt op de knop om de foto's te bekijken. Maar vind zelf zonder foto's want minder druk. Anders leiden de foto's te veel af. 
 
+foto van test
 
-### Test 2:
+Wat ze wel zei was dat ze de blokken rond de verschillende teksten lekkerder vond lezen. Hierdoor is er meer overzicht en niet 1 lap tekst onder elkaar. 
 
-### Test 3:
+### Test 3: Font and Size
 
-### Test 4:
+Hier kon Darice aangeven wat ze zelf fijn vind om te lezen. Zelf vind ze de letter grootte 22px en de interlinie 33 px fijn. En de lettertype San-serif vind ze makkelijk lezen. 
 
-### Test 5:
+img van test
 
+Darice vind het juist leuk als je zelf de tekst kan instellen en het zou ook leuk zijn als he dark mode gebruikt, zodat je 's avonds ook prettig kan lezen.
 
+### Test 4: De tekst breedte
 
+Darice geeft hier aan dat ze 65 characters het beste vind want de hele breedte is niet zo fijn lezen. En zegt ook dat 600px als breedte misschien het beste is. 
 
+img test
+
+### Test 5: Animatie
+
+Darice geeft bij deze demo aan dat ze het zonder de animatie zou doen, met de tekst inladen. Maar dat je het wel voor 1 woord kan doen. Gewoon in de tekst. 
+
+### Verdere tips van Darice:
+
+- De links verwerken in de transcript, dus bijvoorbeeld van een website waar ze over praten of een boek. dat je dan de cover van het boek laat zien. Zoals Goodreads. Normaal staan alle links onderaan de transcript en moet je eerst naar beneden scrollen.
+- Transcripts moeten echt voelen, humaan. We zijn allemaal maar mensen en fouten in de transcripts voelen echt. Dus Uhm... of I-I... Yeah you know... Voor een voorbeeld kan je kijken bij [webmaterials.design](https://webmaterials.design/posts/01-hello-world/). Dus geen geëdit transcript.
+- En als je emojis in verwerkt, doe het aan het einde van de zin.
