@@ -5,6 +5,8 @@ link is [hier]() te vinden.
 
 ## Wat wil ik testen
 - De kleur achter de namen goed
+- layout okay
+- bericht weergave met de font-size niet te druk, leesbaar
 - Dark mode zelf aan uit zetten, en automatisch switchen 's avonds
 
 ## Vragen
