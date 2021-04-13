@@ -13,6 +13,14 @@
 
 ## Week 2
 
+[Voorbereiding Test 2 📚](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Voorbereiding-Test-2---14-april-%F0%9F%93%9A)
+
+[Testresultaten]()
+
+[Conclusie en volgende stap]()
+
+[Onderzoek/prototype 2]()
+
 ## Week 3
 
 ## Week 4
