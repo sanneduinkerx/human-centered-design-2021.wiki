@@ -1,5 +1,5 @@
 ## Inleiding
-Voor het vak Human Centred Design is de opdracht om te testen, onderzoeken en prototypen voor 1 gebruiker. Ik mag voor Darice da Cuba een demo maken, Darice is op latere leeftijd doof geworden, en weet nog wel hoe geluid was. Ik heb zelf gekozen voor de podcast, omdat mij dat een erg leuke uitdaging lijkt. Ik ga leren over usability testen en wat er allemaal bij komt kijken als het gaat over accesibility. In deze Wiki vind je de documentatie van de testen die ik gedaan heb met Darice en de uitkomsten en conclusies.
+Voor het vak Human Centred Design is de opdracht om te testen, onderzoeken en prototypen voor 1 gebruiker. Ik mag voor Darice de Cuba een demo maken, Darice is op latere leeftijd doof geworden, en weet nog wel hoe geluid was. Ik heb zelf gekozen voor de podcast, omdat mij dat een erg leuke uitdaging lijkt. Ik ga leren over usability testen en wat er allemaal bij komt kijken als het gaat over accesibility. In deze Wiki vind je de documentatie van de testen die ik gedaan heb met Darice en de uitkomsten en conclusies.
 
 ## Inhoudsopgave
 
