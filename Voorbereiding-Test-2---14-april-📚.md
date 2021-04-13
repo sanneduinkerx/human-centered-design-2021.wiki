@@ -8,4 +8,4 @@ link is [hier]() te vinden.
 - Dark mode zelf aan uit zetten, en automatisch switchen 's avonds
 
 ## Vragen
-- Wat vind je fijner, de gehele transcript op 1 webpagina of klikken?
+- Wat vind je fijner, scrollen door de pagina, dus verticaal of liever als een boek klikken door pagina's en dan minder berichten op 1 pagina.
