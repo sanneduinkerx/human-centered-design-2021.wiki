@@ -8,4 +8,4 @@ link is [hier]() te vinden.
 - Dark mode zelf aan uit zetten, en automatisch switchen 's avonds
 
 ## Vragen
-- verzin morgen
+- Wat vind je fijner, de gehele transcript op 1 webpagina of klikken?
