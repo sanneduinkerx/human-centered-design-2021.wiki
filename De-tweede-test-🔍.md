@@ -66,6 +66,8 @@ Rick heeft de weergave getest en user interface van de links en extra informatie
 
 ### Bij closed caption concept
 
-Bij deze tests heb ik zelf niet heel veel bevindingen gevonden. Maar Darice gaf wel bij 2 prototypes aan, die beide werkte met toon en nadruk leggen of vergrootte van een woord dat je niet onnodig een woord groter moet maken ook al ligt de emotie/toon daar niet. Maak het niet meer dan nodig is en focus echt op het overbrengen van de toon wat je hoort. En ze gaf ook aan dat als ze beeld ziet ze ook niet nog emojis hoeft te zien, omdat ze de gezichtsuitdrukkingen wel kan zien dan. Maar bij een podcast kunnen emojis weer wel.
+Bij deze tests heb ik zelf niet heel veel bevindingen gevonden. Maar Darice gaf wel bij 2 prototypes aan, die beide werkte met toon en nadruk leggen of vergrootte van een woord dat je niet onnodig een woord groter moet maken ook al ligt de emotie/toon daar niet. Maak het niet meer dan nodig is en focus echt op het overbrengen van de toon wat je hoort. En als je echt te vaak of te veel overbrengt met dikke woorden verliest het zijn meaning. En ze gaf ook aan dat als ze beeld ziet ze ook niet nog emojis hoeft te zien, omdat ze de gezichtsuitdrukkingen wel kan zien dan. Maar bij een podcast kunnen emojis weer wel. 
+
+Ze gaf bij kleur ook aan dat kleur wel lastig is net zoals emojis dat iedereen dat anders interpreteert. 
 
 Wat ik heel leuk vond bij deze testen bij closed caption was ook dat een iemand gebruikte friends als reference en dan de eerste aflevering. Toevallig ben ik zelf ook fan daarvan. En ze kon precies uitleggen waar de toon lag van Chandler en Joey en dat dat in het prototype dus niet helemaal goed overkwam. Omdat Darice toen de show keek toen ze nog geluid hoorde kon ze dat goed uitleggen. En dat vond ik erg fascinerend. 
