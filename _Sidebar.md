@@ -18,14 +18,16 @@
 
 [Mijn concept nu 🤓](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Mijn-concept-nu-%F0%9F%A4%93)
 
+Verder onderzoek?[]()
+
 ## Week 3 - De laatste test
 
-[Demo voor test 3 💻]()
+Demo voor test 3 💻[]()
 
-[Voorbereiding laatste test 🔨]()
+Voorbereiding laatste test 🔨[]()
 
-[De laatste test🎬]()
+De laatste test🎬[]()
 
-[Conclusie en bevindingen🤓]()
+Conclusie en bevindingen🤓[]()
 
 ## Week 4 - Uiteindelijke Concept 
