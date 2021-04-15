@@ -16,7 +16,7 @@
 
 [Conclusie en volgende stap ✏️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-volgende-stap-%E2%9C%8F%EF%B8%8F)
 
-[Mijn concept nu 🤓](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Mijn-plan-concept-nu-%F0%9F%A4%93)
+[Mijn concept nu 🤓](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Mijn-concept-nu-%F0%9F%A4%93)
 
 ## Week 3 - De laatste test
 
