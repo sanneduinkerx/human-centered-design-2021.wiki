@@ -1,4 +1,11 @@
-## Demo
+# Demo Prototype
+
+## Schets
+Ik had een kleine schets gemaakt hoe ik de interface eruit wil laten zien.
+
+<img width="400" alt="Screenshot 2021-04-08 at 14 56 43" src="https://user-images.githubusercontent.com/60745348/114030418-b5e44480-987a-11eb-9819-8c33626da406.png">
+
+## Demo link
 
 img here
 
