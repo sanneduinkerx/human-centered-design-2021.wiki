@@ -16,7 +16,7 @@
 
 [Conclusie + belangrijkste bevindingen ✏️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-volgende-stap-%E2%9C%8F%EF%B8%8F)
 
-[Mijn concept ideeën 🤓](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Mijn-concept-nu-%F0%9F%A4%93)
+[Concept 🤓](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Mijn-concept-nu-%F0%9F%A4%93)
 
 Verder onderzoek?[]()
 
