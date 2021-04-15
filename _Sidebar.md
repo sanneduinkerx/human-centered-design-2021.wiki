@@ -8,9 +8,6 @@
 
 [Verder Onderzoek 🕵🏼‍♀️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Onderzoek-Podcast-Transcript)
 
-[Eerste prototype na de test 📱](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Eerste-prototype-na-test-%F0%9F%93%B1)
-
-
 ## Week 2
 
 [Voorbereiding Test 2 📚](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Voorbereiding-Test-2---14-april-%F0%9F%93%9A)
