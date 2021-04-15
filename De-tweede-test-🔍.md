@@ -8,6 +8,8 @@ Ik heb getest op soort dark mode en weergave van bericht.
 
 <img width="700" alt="Screenshot 2021-04-14 at 13 22 02" src="https://user-images.githubusercontent.com/60745348/114852969-98b3f680-9de3-11eb-9e92-150e9161a5fb.png">
 
+### Weergave blokken tekst
+
 Als eerste heb ik gevraagd welke weergave Darice het meest overzichtelijk vond en daarvoor nam ze de tijd om alle weergave goed te bekijken. En vertelde zelf dat ze **weergave 4** het meest overzichtelijk vond met de tekst en kleur bovenaan. 
 
 <img width="747" alt="weergave 4 " src="https://user-images.githubusercontent.com/60745348/114897225-53a6b900-9e11-11eb-8b7e-fdbc63b44597.png">
@@ -18,20 +20,28 @@ Daarbij gaf ze ook aan dat ze het goed vond om dan eerst te beginnen met de hele
 
 Ze gaf ook aan dat ze de informatie over de podcast, links van het scherm, fijn vond, ook de duur van de podcast. Waar ik zelf nog over twijfelde omdat de duur van de podcast echt het praten is van 84 min en als je leest is dat meestal niet net zolang omdat je scant. 
 
-img here
+<img width="753" alt="info" src="https://user-images.githubusercontent.com/60745348/114899180-075c7880-9e13-11eb-9089-22e52182bc57.png">
 
-Daarnaast vond ze het vakje met 'intro tune' een goed detail, dat viel haar ook op. Ook al had ik daar niet echt een vraag voor. Dit detail gaf ze op het einde van alle tests ook nog aan, dat ze dat een gaaf idee vond. 
+Daarnaast vond ze het vakje met 'intro tune' een goed detail, dat viel haar ook op. Ook al had ik daar niet echt een vraag voor. Dit detail gaf ze op het einde van alle tests ook nog aan, dat ze dat een gaaf idee vond. Dit vond ik wel een belangrijke bevinding ook omdat ik zelf me er niet erg bewust van was omdat het een klein detail was.
 
-img here
+<img width="501" alt="tune" src="https://user-images.githubusercontent.com/60745348/114899197-0aefff80-9e13-11eb-9f55-7bd84dc96569.png">
 
+### Dark mode
+
+Daarna kon Darice 3 soorten dark mode bekijken welke versie ze zelf het prettigste vond lezen. Daar nam ze rustig de tijd voor en switchte een paar keer door de opties heen. 2 keer door opties 1 en 2 en ze bleef wat langer hangen bij de derde optie en daarbij gaf ze ook aan dat ze die het beste vond. Ook vanwege de wit ruimte en de border.
+
+IMG HERE
 
 ## De andere demo's van medestudenten 👨🏼‍💻
 
-### Stan - Darkmode + emotie 
+### Stan - Darkmode + emotie + visuele toon 
 Stan had getest op dark mode, welke opties Darice prettig vond. En hij had ook getest op emotie per zin, per woord en per paragraaf. 
 
 img here
 
+Stan had verschillende opties voor dark mode en Darice vond zelf de optie het prettigste waarbij je zelf kan switchen van light naar dark mode EN dat het automatisch switched 's avonds. 
+
+IMG HERE
 
 ### Nathan B - toon + transcript per zin in beeld
 
