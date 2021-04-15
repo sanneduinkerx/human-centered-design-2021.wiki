@@ -20,5 +20,12 @@
 
 ## Week 3 - De laatste test
 
+[Demo voor test 3 💻]()
+
+[Voorbereiding laatste test 🔨]()
+
+[De laatste test🎬]()
+
+[Conclusie en bevindingen🤓]()
 
 ## Week 4 - Uiteindelijke Concept 
