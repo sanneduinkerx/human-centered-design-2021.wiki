@@ -1,4 +1,4 @@
-### Mijn plan/concept tot nu toe
+### Mijn plan tot nu toe
 
 - Responsive webpagina, zodat Darice het ook op telefoon kan lezen (ze gebruikt 50/50 laptop en telefoon om transcript te lezen)
 - Info en duur podcast 
