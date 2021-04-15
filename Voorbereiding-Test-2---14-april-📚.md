@@ -7,6 +7,8 @@ Ik had een kleine schets gemaakt hoe ik de interface eruit wil laten zien.
 
 ## Demo link
 
+In de demo heb ik een transcript gebruikt van Damn, Honey omdat Darice daar vorige week ook over sprak en dat een podcast is die ze weleens leest.
+
 <img width="700" alt="Screenshot 2021-04-14 at 13 22 02" src="https://user-images.githubusercontent.com/60745348/114852969-98b3f680-9de3-11eb-9e92-150e9161a5fb.png">
 
 link is [hier](https://sanneduinkerx.github.io/human-centered-design-2021/Podcast-v1/index.html) te vinden.
