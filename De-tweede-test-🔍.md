@@ -3,8 +3,11 @@ Iedereen binnen de groep had nu een eigen demo om te testen voor Darice. Omdat w
 
 <img width="800" alt="linkjes" src="https://user-images.githubusercontent.com/60745348/114866037-60b4af80-9df3-11eb-9e8e-77e7c5756519.png">
 
+Je kunt alle demo's [hier](https://stanbankras.github.io/human-centered-design-2021/prototypes-w-2/) bekijken.
+
 ## Mijn prototype test 💻:
 Ik heb getest op soort dark mode en weergave van bericht.
+Bekijk demo [hier](https://sanneduinkerx.github.io/human-centered-design-2021/Podcast-v1/index.html).
 
 <img width="700" alt="Screenshot 2021-04-14 at 13 22 02" src="https://user-images.githubusercontent.com/60745348/114852969-98b3f680-9de3-11eb-9e92-150e9161a5fb.png">
 
