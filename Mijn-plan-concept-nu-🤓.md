@@ -1,6 +1,7 @@
 ### Mijn plan/concept tot nu toe
 
 - Responsive webpagina, zodat Darice het ook op telefoon kan lezen (ze gebruikt 50/50 laptop en telefoon om transcript te lezen)
+- Info en duur podcast 
 - Gemakkelijk en visueel transcript lezen:
    - Door tekst in blokken te plaatsen
    - Een kleur achter de naam om sneller te kunnen scannen
