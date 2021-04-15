@@ -4,6 +4,7 @@ De test ging erg goed en ik heb veel inzichten kunnen halen uit de kennismakings
 
 ### Belangrijkste bevindingen uit de test 📋
 
+- De aanname die Stan en ik hadden om de sprekers te laten zien, klopte niet, Darice wilt liever niet de foto's erbij dat lijdt af
 - Een blok om de tekst per spreker in podcast, zodat het overzichtelijker is
 - Verschillende kleuren bij de naam, om onderscheid te maken
 - De link van een besproken website meteen in de transcript of een besproken boek, bookcover laten zien.
