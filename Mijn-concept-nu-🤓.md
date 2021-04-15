@@ -1,19 +1,13 @@
-### Mijn plan tot nu toe
+## Use case
 
-- Responsive webpagina, zodat Darice het ook op telefoon kan lezen (ze gebruikt 50/50 laptop en telefoon om transcript te lezen)
-- Info en duur podcast 
-- Gemakkelijk en visueel transcript lezen:
-   - Door tekst in blokken te plaatsen
-   - Een kleur achter de naam om sneller te kunnen scannen
-   - De links in de transcript meteen plaatsen zodat Darice niet naar beneden hoeft te scrollen
-- Een functie dat Darice zelf font-size, lettertype en dark mode (dat ook automatisch switched 's avonds) kan aanpassen
+*Opgestelde use case gehaald uit de testen:*
 
-Nog testen: 
-- De 'intro tune' stukjes iets uitbreiden als iemand lacht (Must - belangrijk voor betere ervaring overbrengen podcast)
-- **Toon** in transcript laten overbrengen (Must - belangrijk om te testen)
-- Interactie in transcript -> links, hover, misschien uitleg bij woorden die lastig zijn? of plaatjes als je hover over een boek titel of product (Should)
-- Inhoudsopgave om sneller door transcript te navigeren (Could - niet belangrijkste om te testen)
+Darice leest vaak podcast transcripts op haar telefoon of laptop. Zelf wil ze graag dat dit overzichtelijk is en dat ze snel er doorheen kan scannen. Darice gaf aan dat je niet altijd leest maar ook vaak scant en dan zou het wel fijn zijn als ze duidelijk ziet wie er praat bijvoorbeeld. Ook is de toon belangrijk en een uitdaging om dit goed over te brengen. 
 
-<img width="800" alt="Screenshot 2021-04-15 at 13 04 49" src="https://user-images.githubusercontent.com/60745348/114859711-69a18300-9deb-11eb-8b55-a1a5f4ac2838.png">
+## Concept 1
 
-Voor Darice wil ik dus focussen op het **prettig lezen** van een transcript met behulp van *visuele hiërarchie* en zelf veel *autonomie* hebben in het lezen van de transcript. Dus Darice kan zelf helemaal aanpassen hoe de weergave van de tekst eruit ziet, ook omdat ze zelf aangaf dat ze dat fijn vind. En **kleine interacties** toepassen om het wat leuker te maken en een goede ervaring over te brengen. Dit kan zijn *links* in de tekst zelf of een *hover*. Daarnaast is het overbrengen van **de toon** binnen een podcast belangrijk zodat Darice ook de emotie leest en kan *beleven*.
+Mijn concept is een webpagina waar Darice transcripts overzichtelijk kan lezen en duidelijk ziet wie wanneer wat zegt met kleuren en in blokken. En met de ervaring dat ze ook de toon van de personen beleeft in de podcast. 
+
+Op deze webpagina kan Darice zelf aangeven hoe groot het lettertype kan zijn en lettergrootte, ze gaf zelf aan dat ze dat juist fijn vond als je zelf de weergave kan aanpassen. Met ook switchen naar dark mode bij zonsondergang. Daarnaast de toon van de personen visueel of met emojis aangeven is mijn volgende focus binnen het concept. Als laatste, Darice gaf ook als tip om de links van een website, een gerecht of boek in de tekst meteen neer te zetten, zodat Darice niet helemaal niet beneden moet scrollen. Hier kan ik dan wat meer interactie toepassen.
+
+
