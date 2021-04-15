@@ -6,7 +6,7 @@ Darice leest vaak podcast transcripts op haar telefoon of laptop. Zelf wil ze gr
 
 ## Concept 1
 
-Mijn concept is een webpagina waar Darice transcripts overzichtelijk kan lezen en duidelijk ziet wie wanneer wat zegt met kleuren en in blokken. En met de ervaring dat ze ook de toon van de personen beleeft in de podcast. 
+Mijn concept is een webpagina waar Darice transcripts overzichtelijk kan lezen en duidelijk ziet wie wanneer wat zegt met kleuren en in blokken. En met de ervaring dat ze ook de toon van de personen beleeft in de podcast. Ik wil misschien nog een homepagina toevoegen dat Darice verschillende podcast transcripts kan lezen.
 
 De layout is een beetje vergelijkbaar met het prototype wat ik had getest:
 
