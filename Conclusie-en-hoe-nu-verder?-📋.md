@@ -16,13 +16,12 @@ De test ging erg goed en ik heb veel inzichten kunnen halen uit de kennismakings
 
 # Hoe nu verder 🤓
 
-Mijn volgende stap is eerst een profiel van Darice opzetten, zodat ik een overzicht heb van de persoon voor wie ik het ontwerp mag maken. Daarnaast wil ik nog wat verder onderzoek doen naar verschillende transcripten en vooral transcripts van podcasts die Darice leuk vind. Door te kijken naar hoe een transcript eruit ziet kan ik dat verwerken in mijn ontwerp. Ik wil ook nog kijken naar goede voorbeelden van visuele hiërarchie van een transcript of iets wat er op lijkt voor wat ideeën. Ik wil nog kort onderzoek doen naar de fonts welke het prettigste leest. Ik ga daarna snel aan de slag met schetsen van mijn eerste ideeën met toepassing van de tips van Darice. En een eerste prototype maken zodat ik dat volgende week dat kan testen. 
+Ik wil nog wat verder onderzoek doen naar verschillende transcripten en vooral transcripts van podcasts die Darice leuk vind. Door te kijken naar hoe een transcript eruit ziet kan ik dat verwerken in mijn ontwerp. Ik wil ook nog kijken naar goede voorbeelden van visuele hiërarchie van een transcript of iets wat er op lijkt voor wat ideeën. Ik wil nog kort onderzoek doen naar de fonts welke het prettigste leest. Ik ga daarna snel aan de slag met schetsen van mijn eerste ideeën met toepassing van de tips van Darice. En een eerste prototype maken zodat ik dat volgende week dat kan testen. 
 
 ## To Do list:
 
-- [X] Profiel Darice
 - [X] Onderzoek naar transcripts
-- [ ] Goede voorbeelden van visuele hiërarchie
+- [X] Goede voorbeelden van visuele hiërarchie
 - [ ] Goede leesbare fonts
 - [X] Schetsen van ideeën
-- [ ] Eerste ontwerp online maken 
+- [X] Eerste ontwerp online maken 
