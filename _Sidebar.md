@@ -12,7 +12,7 @@
 
 [Voorbereiding Test 2 + Demo 📱](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Voorbereiding-Test-2---14-april-%F0%9F%93%9A)
 
-[De tweede test 🔍]()
+[De tweede test 🔍](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/De-tweede-test-%F0%9F%94%8D)
 
 [Conclusie en volgende stap ✏️]()
 
