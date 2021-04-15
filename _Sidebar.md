@@ -16,8 +16,9 @@
 
 [Conclusie en volgende stap ✏️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-volgende-stap-%E2%9C%8F%EF%B8%8F)
 
-[Onderzoek/prototype 2]()
+[Onderzoek?]()
 
 ## Week 3 - De laatste test
+
 
 ## Week 4 - Uiteindelijke Concept 
