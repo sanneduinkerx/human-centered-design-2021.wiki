@@ -10,7 +10,7 @@
 
 ## Week 2
 
-[Voorbereiding Test 2 📚](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Voorbereiding-Test-2---14-april-%F0%9F%93%9A)
+[Voorbereiding Test 2 📚 + Demo 📱](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Voorbereiding-Test-2---14-april-%F0%9F%93%9A)
 
 [Testresultaten]()
 
