@@ -14,7 +14,7 @@
 
 [De tweede test 🔍](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/De-tweede-test-%F0%9F%94%8D)
 
-[Conclusie en volgende stap ✏️]()
+[Conclusie en volgende stap ✏️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-volgende-stap-%E2%9C%8F%EF%B8%8F)
 
 [Onderzoek/prototype 2]()
 
