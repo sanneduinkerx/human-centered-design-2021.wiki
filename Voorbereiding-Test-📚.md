@@ -32,6 +32,9 @@ De verschillende ideeën/aannames hebben we opgezet tot kleine demo's, ik heb sa
 <img width="900" alt="spreker visueel" src="https://user-images.githubusercontent.com/60745348/113883083-21b4a780-97be-11eb-8a53-07bf3a5f8eb8.png">
 
 ### De demo's die de andere gemaakt hadden:
+
+Bekijk de [Demo's](https://nathanneelis.github.io/human-centered-design-2021/sprekers/index.html).
+
 - Font & Size aanpassen met slider in een transcript (Nathan N):
 
 <img width="900" alt="Screenshot 2021-04-07 at 17 25 44" src="https://user-images.githubusercontent.com/60745348/114001355-27f96100-985c-11eb-9f4b-9e115b34cd19.png">
@@ -51,6 +54,3 @@ De verschillende ideeën/aannames hebben we opgezet tot kleine demo's, ik heb sa
 - Met animatie, stuk voor stuk een woord laten zien met accentueren van bepaalde woorden. (Mohammed):
 
 <img width="900" alt="Screenshot 2021-04-07 at 17 25 56" src="https://user-images.githubusercontent.com/60745348/114001709-773f9180-985c-11eb-878b-2d6732b673e4.png">
-
-[Demo's bekijken](https://nathanneelis.github.io/human-centered-design-2021/sprekers/index.html)
-
