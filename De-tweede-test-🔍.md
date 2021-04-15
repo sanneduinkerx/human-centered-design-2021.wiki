@@ -59,7 +59,7 @@ Stan had getest op dark mode, welke opties Darice prettig vond. En hij had ook g
 
 Bij Nathan testten hij de vormgeving/interface van de zinnen. En hierbij viel me op dat Darice ging testen of de links/button bereikbaar waren en of er focus was op de website. Hierbij zie je weer dat Darice echt een ontwerper is die focust op toegankelijkheid en dat vond ik erg interessant om te zien. Nathan's website had geen focus. Maar dat kwam volgens mij door de browser, firefox heeft dat minder dan Chrome.
 
-### Bij closed caption concept
+### Bij closed caption concepten
 
 Bij deze tests heb ik zelf niet heel veel bevindingen gevonden. Maar Darice gaf wel bij 2 prototypes aan, die beide werkte met toon en nadruk leggen of vergrootte van een woord dat je niet onnodig een woord groter moet maken ook al ligt de emotie/toon daar niet. Maak het niet meer dan nodig is en focus echt op het overbrengen van de toon wat je hoort. En als je echt te vaak of te veel overbrengt met dikke woorden verliest het zijn meaning. En ze gaf ook aan dat als ze beeld ziet ze ook niet nog emojis hoeft te zien, omdat ze de gezichtsuitdrukkingen wel kan zien dan. Maar bij een podcast kunnen emojis weer wel. 
 
