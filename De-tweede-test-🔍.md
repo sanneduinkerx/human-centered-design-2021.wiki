@@ -55,14 +55,9 @@ Dus op full-width: dark mode 3 en op small-width: dark mode 2. Maar voor beide g
 ### Bij Stan's test 
 Stan had getest op dark mode, welke opties Darice prettig vond. En hij had ook getest op emotie per zin, per woord en per paragraaf. Stan had verschillende opties voor dark mode en Darice vond zelf de optie het prettigste waarbij je zelf kan switchen van light naar dark mode EN dat het automatisch switched 's avonds. Dit is iets wat ik zelf ook wil toepassen binnen mijn concept, ook omdat ik zelf versies had getest. Wat mij opviel bij de test was dat Darice heel snel ging checken of het contrast wel goed was met inspector in firefox, omdat ze twijfelde bij de darkmode of het contrast goed was. Daarnaast had Stan ook gevraagd over de emotie bij een woord, zin of paragraaf. En Darice vroeg hierbij ook of hij had geluisterd naar de podcast zelf om de toon ook goed over te brengen naar Darice. Ik vind dat zelf een goede tip voor mezelf als ik de emotie wil overbrengen van de podcast. En Darice gaf aan dat de emotie/toon echt ligt aan hoelang de emotie blijft bij de persoon die het uitspreekt, dat kan zijn een woord of een zin. Maar dat ligt geheel aan de situatie. Maar als ze een voorkeur moest geven, kiest ze voor emotie per zin. Maar dan moet het echt ook de toon in de hele zin zijn, het ligt aan context. 
 
-
 ### Nathan B test
 
 Bij Nathan testten hij de vormgeving/interface van de zinnen. En hierbij viel me op dat Darice ging testen of de links/button bereikbaar waren en of er focus was op de website. Hierbij zie je weer dat Darice echt een ontwerper is die focust op toegankelijkheid en dat vond ik erg interessant om te zien. Nathan's website had geen focus. Maar dat kwam volgens mij door de browser, firefox heeft dat minder dan Chrome.
-
-### Rick test
-
-Rick heeft de weergave getest en user interface van de links en extra informatie. Hierbij gaf Darice aan dat ze de wolkjes fijn vond dat het rechts en links is uitgelijnd is erg overzichtelijk. 
 
 ### Bij closed caption concept
 
