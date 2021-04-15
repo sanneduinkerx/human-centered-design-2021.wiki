@@ -8,7 +8,7 @@ Ik heb getest op soort dark mode en weergave van bericht.
 
 <img width="700" alt="Screenshot 2021-04-14 at 13 22 02" src="https://user-images.githubusercontent.com/60745348/114852969-98b3f680-9de3-11eb-9e92-150e9161a5fb.png">
 
-### Weergave blokken tekst
+### Weergave blokken tekst 💬
 
 Als eerste heb ik gevraagd welke weergave Darice het meest overzichtelijk vond en daarvoor nam ze de tijd om alle weergave goed te bekijken. En vertelde zelf dat ze **weergave 4** het meest overzichtelijk vond met de tekst en kleur bovenaan. Wat mij wel meteen opviel was dat de kleuren ietsje anders waren op het scherm van Darice.
 
@@ -26,25 +26,27 @@ Daarnaast vond ze het vakje met 'intro tune' een goed detail, dat viel haar ook 
 
 <img width="501" alt="tune" src="https://user-images.githubusercontent.com/60745348/114899197-0aefff80-9e13-11eb-9f55-7bd84dc96569.png">
 
-### Dark mode
+### Dark mode 🌓
 
 Daarna kon Darice 3 soorten dark mode bekijken welke versie ze zelf het prettigste vond lezen. Daar nam ze rustig de tijd voor en switchte een paar keer door de opties heen. 2 keer door opties 1 en 2 en ze bleef wat langer hangen bij de derde optie en daarbij gaf ze ook aan dat ze die het beste vond. Darice vond dit de beste optie omdat de blokken hier goed los van elkaar staan met de witruimte en de witte border. En hier vind ze dan weergave 4 nog steeds de beste weergave om te lezen.
 
-IMG HERE
+<img width="700" alt="darkmode3" src="https://user-images.githubusercontent.com/60745348/114915385-c456d100-9e23-11eb-8b1b-f92fd745eb08.png">
+<img width="700" alt="weergave 4" src="https://user-images.githubusercontent.com/60745348/114916570-3bd93000-9e25-11eb-9ea9-25a0b8b42d3d.png">
 
-### Responsive
+### Responsive 📱💻
 
 Als laatste kon Darice nog de responsiveness testen hoe je dat de layout bekijkt op de telefoon ongeveer. Dat vond ze er prima uit zien, ze ging er even doorheen scrollen.
 
-img here
+<img width="236" alt="responsive" src="https://user-images.githubusercontent.com/60745348/114916933-af7b3d00-9e25-11eb-9192-1a85469cd051.png">
 
 en Darice testten ook meteen de verschillende dark mode op die stand. Ze ging ook hier alle 3 de dark modes vergelijken en even bekijken welke ze het prettigste vond.
 
-IMG here IMg here
+<img width="236" alt="darkmode 2" src="https://user-images.githubusercontent.com/60745348/114916916-aa1df280-9e25-11eb-800d-5e7ca9bf6b84.png">
+<img width="236" alt="darkmode33" src="https://user-images.githubusercontent.com/60745348/114916930-aee2a680-9e25-11eb-8a8c-c24e41ab7a53.png">
 
 Ze geeft aan dat bij responsive je dan de witte border weg kan laten omdat er dan al onderscheid is tussen de tekst, dus dan zou Darice kiezen voor dark mode 2.
 
-img here
+<img width="236" alt="darkmode2 1" src="https://user-images.githubusercontent.com/60745348/114916923-ad18e300-9e25-11eb-9e8b-6ea6d03ba3ec.png">
 
 Dus op full-width: dark mode 3 en op small-width: dark mode 2. Maar voor beide gevallen light en dark mode koos ze voor weergave 4, de naam en kleur boven aan het vlak.
 
