@@ -1,4 +1,4 @@
-## Week 1
+## Week 1 - De Eerste test
 
 [Voorbereiding Test 📚](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Voorbereiding-Test-%F0%9F%93%9A)
 
@@ -8,7 +8,7 @@
 
 [Verder Onderzoek 🕵🏼‍♀️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Onderzoek-Podcast-Transcript)
 
-## Week 2
+## Week 2 - De tweede test
 
 [Voorbereiding Test 2 + Demo 📱](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Voorbereiding-Test-2---14-april-%F0%9F%93%9A)
 
@@ -18,6 +18,6 @@
 
 [Onderzoek/prototype 2]()
 
-## Week 3
+## Week 3 - De laatste test
 
-## Week 4
+## Week 4 - Uiteindelijke Concept 
