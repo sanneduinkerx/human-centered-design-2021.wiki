@@ -8,11 +8,11 @@
    - De links in de transcript meteen plaatsen zodat Darice niet naar beneden hoeft te scrollen
 - Een functie dat Darice zelf font-size, lettertype en dark mode (dat ook automatisch switched 's avonds) kan aanpassen
 
-Nog testen:
-- De 'intro tune' stukjes iets uitbreiden als iemand lacht 
-- **Toon** in transcript laten overbrengen
+Nog testen: 
+- De 'intro tune' stukjes iets uitbreiden als iemand lacht (Must - belangrijk voor betere ervaring overbrengen podcast)
+- **Toon** in transcript laten overbrengen (Must - belangrijk om te testen)
 - Interactie in transcript -> links, hover, misschien uitleg bij woorden die lastig zijn? of plaatjes als je hover over een boek titel of product
-- Inhoudsopgave om sneller door transcript te navigeren
+- Inhoudsopgave om sneller door transcript te navigeren (Could - niet belangrijkste om te testen)
 
 <img width="800" alt="Screenshot 2021-04-15 at 13 04 49" src="https://user-images.githubusercontent.com/60745348/114859711-69a18300-9deb-11eb-8b55-a1a5f4ac2838.png">
 
