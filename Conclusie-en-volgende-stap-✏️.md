@@ -35,6 +35,7 @@ Door de test en eerder onderzoek heb ik een aantal nieuwe ideeën die ik wil uit
 - **Interactie** toepassen en testen, met de **links** en een **hover** toepassen, plaatjes bij hover, of moeilijke woorden
 - Add **nonsense**, bedenk nog iets geks -> misschien bij de interactie
 
+Later, eerst bovenstaande: 
 - Een **inhoudsopgave** hebt van de content binnen de transcript -> ook geen must bovenstaande eerst.
 - ander idee: **homepagina** toepassen met meer podcasts om te bekijken, is geen must eerst focussen op bovenstaande, dit misschien als laatste
 
