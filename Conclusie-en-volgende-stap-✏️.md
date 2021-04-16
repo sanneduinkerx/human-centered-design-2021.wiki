@@ -25,6 +25,7 @@ Bij het testen van mijn prototype heb ik dingen ontdekt bij Darice die ze goed v
 - Dark mode zelf kunnen instellen, maar ook automatisch switchen als het donker wordt 's avonds.
 - Eerst hele naam dan naar afkortingen overstappen
 - Beschrijving en duur van podcast is fijn
+- emotie liefst per zin, als Darice moest kiezen, maar ligt aan situatie
 
 ## Hoe nu verder? 🕵🏼‍♀️
 
