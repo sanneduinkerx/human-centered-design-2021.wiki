@@ -20,7 +20,7 @@
 
 ## Week 3 - De laatste test
 
-Demo voor test 3 💻[]()
+[Demo voor test 3 💻](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Demo-test-3)
 
 Voorbereiding laatste test 🔨[]()
 
