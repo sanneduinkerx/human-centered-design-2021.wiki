@@ -95,3 +95,13 @@ Verder geeft ze aan dat de rest heel duidelijk is. Op het einde van de test geef
 Verder heel duidelijk allemaal. ik merk tijdens het testen dat ze het leuk vind om te testen, uit te zoeken wat werkt en niet, en mee te experimenteren.
 
 # Andere demo's
+
+## Podcast
+- Bij stan kon Darice kiezen welke emojis ze vond passen bij welke emoties, en ze gaf 3 emoties aan die ze dan belangrijk vond en vulde dat als volgt in: blij: 😀, geirriteerd: 😡, geschokt: 😕. En gaf aan dat 3 belangrijkste emojis ook ligt aan het onderwerp waarover gepraat wordt. Dus als het over ziekte gaat, bedroefd en bang of bij politiek boos of geschokt. 
+- Nathan gebruikte gifjes om emotie aan te geven, Darice gaf aan dat ze helemaal blij wordt van gifjes.
+- 
+
+
+## Closed Captions
+- Darice geeft bij verschillende demo's aan dat kleur met toon associëren of met emotie dat dat erg vaag is.
+- 
