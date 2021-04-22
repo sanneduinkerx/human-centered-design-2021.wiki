@@ -4,7 +4,7 @@
 
 [De Kenningsmakingstest🙋🏼‍♀️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/kennismakingstest-%F0%9F%99%8B%F0%9F%8F%BC%E2%80%8D%E2%99%80%EF%B8%8F)
 
-[Conclusie + belangrijkste bevindingen 📋](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-hoe-nu-verder%3F-%F0%9F%93%8B)
+[Conclusie + bevindingen 📋](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-hoe-nu-verder%3F-%F0%9F%93%8B)
 
 [Verder Onderzoek 🕵🏼‍♀️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Onderzoek-Podcast-Transcript)
 
@@ -14,7 +14,7 @@
 
 [De tweede test 🔍](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/De-tweede-test-%F0%9F%94%8D)
 
-[Conclusie + belangrijkste bevindingen ✏️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-volgende-stap-%E2%9C%8F%EF%B8%8F)
+[Conclusie + bevindingen ✏️](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-volgende-stap-%E2%9C%8F%EF%B8%8F)
 
 [Concept 🤓](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Mijn-concept-nu-%F0%9F%A4%93)
 
