@@ -98,6 +98,7 @@ Verder heel duidelijk allemaal. ik merk tijdens het testen dat ze het leuk vind 
 
 ## Podcast
 - Bij stan kon Darice kiezen welke emojis ze vond passen bij welke emoties, en ze gaf 3 emoties aan die ze dan belangrijk vond en vulde dat als volgt in: blij: 😀, geirriteerd: 😡, geschokt: 😕. En gaf aan dat 3 belangrijkste emojis ook ligt aan het onderwerp waarover gepraat wordt. Dus als het over ziekte gaat, bedroefd en bang of bij politiek boos of geschokt. 
+- Ze geeft dus duidelijk aan dat de 3 belangrijkste emoties gecovered zijn, dus 3 is genoeg emoties met emojis.
 - Nathan gebruikte gifjes om emotie aan te geven, Darice gaf aan dat ze helemaal blij wordt van gifjes.
 - Nathan testte ook op stiltes, en darice gaf aan dat animatie/beeld leuk is maar eronder dan alsnog wel aangeeft [silence] bijvoorbeeld voor duidelijkheid.
 - Hij vroeg aan het einde nog of het belangrijk is om de duur. van een stilte aan te geven, maar van Darice hoeft dat niet. Maar bijvoorbeeld wel 'stilte' of 'lange stilte' als het echt lang stil is. 
@@ -106,6 +107,8 @@ Verder heel duidelijk allemaal. ik merk tijdens het testen dat ze het leuk vind 
 
 
 ## Closed Captions
-- Darice geeft bij verschillende demo's aan dat kleur met toon associëren of met emotie dat dat erg vaag is.
-- 
+- Darice geeft bij verschillende demo's aan dat kleur met toon associëren of met emotie dat dat voor Darice geen verschil maakt. Nu zou Darice kleuren moeten gaan leren waar ze voor staan. En als de kleur dan verandert zou Darice het niet weten.
+- Ze geeft als tip bij een van de demo's 'less is more', dus dit is een principe die belangrijk is bij Darice.
+- En geeft weer aan dat we meer scannen dan echt tekst lezen.
+
 
