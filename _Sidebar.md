@@ -20,12 +20,19 @@
 
 ## Week 3 - De laatste test
 
-[Demo voor test 3 💻](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Demo-test-3)
+[Voorbereiding 🔨 + Demo voor test 3 💻](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Demo-test-3)
 
-Voorbereiding laatste test 🔨[]()
+[De laatste test 🎬](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/De-laatste-test-%F0%9F%8E%AC)
 
-De laatste test🎬[]()
-
-Conclusie en bevindingen🤓[]()
+[Conclusie en bevindingen 🤓](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-bevindingen-%F0%9F%A4%93)
 
 ## Week 4 - Uiteindelijke Concept 
+
+Concept ✏️[]()
+
+Prototype 📱[]()
+
+Onderbouwing[]()
+
+Conclusie + Reflectie 🤔[]()
+
