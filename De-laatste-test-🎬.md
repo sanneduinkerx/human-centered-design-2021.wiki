@@ -46,19 +46,29 @@ Dan vraagt Darice of ik er ook rekening mee heb gehouden als het op je telefoon 
 ### Allerhande gerecht
 Dan bekijkt Darice het allerhande gerecht en vraagt of het een stock foto is, maar het is echt een foto van het gerecht waar ze het in de podcast over hebben. Hier geeft Darice aan dat het dan prima is zo. 
 
+<img width="600" alt="gerecht" src="https://user-images.githubusercontent.com/60745348/115718947-e8fafd80-a37b-11eb-97f6-886c27ecc089.png">
+
 Ik zie heel erg dat ze aan het zoeken is naar de interacties en dat ze het gaaf vind en zegt ook vaak 'ja, ja, ja' in enthousiasme met een lach. Dit vond ik erg leuk om te zien, dat ze het design leuk vind. 
 
 ### Besproken producten
 
-Ze bekijkt ook de dik gedrukte woorden, de producten, dit duurde alleen wat langer met zoeken zag ik. Dus hier misschien nog wat meer aandacht aan besteden, om duidelijker aan te geven dat dit ook interactief was. Ik vraag daarna of Darice of het prettig is dat je de producten ook kan bekijken waar ze over praten in de podcast. En Darice geeft aan dat het handig is en dat scheelt tijd om het op te zoeken. Ze gaf aan dat ze toevallig de saus kent waar ze het in de podcast over hadden, en dat vond ik wel grappig en leuk om te zien. Het is echt een onderwerp wat Darice interesseert en je ziet dat ze dat leuk vind tijdens het testen. 
+Ze bekijkt ook de dik gedrukte woorden, de producten, dit duurde alleen wat langer met zoeken zag ik. Dus hier misschien nog wat meer aandacht aan besteden, om duidelijker aan te geven dat dit ook interactief was. 
+
+<img width="700" alt="product" src="https://user-images.githubusercontent.com/60745348/115720004-ecdb4f80-a37c-11eb-9abe-96975275693c.png">
+
+Ik vraag daarna of Darice of het prettig is dat je de producten ook kan bekijken waar ze over praten in de podcast. En Darice geeft aan dat het handig is en dat scheelt tijd om het op te zoeken. Ze gaf aan dat ze toevallig de saus kent waar ze het in de podcast over hadden, en dat vond ik wel grappig en leuk om te zien. Het is echt een onderwerp wat Darice interesseert en je ziet dat ze dat leuk vind tijdens het testen. 
 
 ### Emotie * lacht *
 
 Darice vraagt of ze echt lacht in de podcast zoals de smiley, 😂, en ik geef aan dat het meer bescheiden is. Dus Darice zegt dan om dan een andere smiley die beter past bij de emotie dus eerder een bescheiden lachende smiley. Ze zegt ook lachend dat het wel heftig is als in de podcast ze steeds echt hard lachen en wanneer iemand veel van de 😂 smileys stuurt in een chat dat dat ook irritant kan zijn. En Darice vind het fijner als het gewoon 1 smiley achter het woord is en niet voor en na het woord, zoals bij he??? huh???.
 
+<img width="600" alt="he huh" src="https://user-images.githubusercontent.com/60745348/115719155-1ba4f600-a37c-11eb-8272-44abfc1373bd.png">
+
 ### Nonsense/grapje
 
-Ze hovert ook meteen over het stukje 'ook alleen dat koeien groente eten?', dat had ze wel meteen door. Ze gaf aan dat de smiley met de koe en sla grappig is maar wel overbodig en geen toegevoegde waarde heeft. 
+Ze hovert ook meteen over het stukje 'ook alleen dat koeien groente eten?', dat had ze wel meteen door. Door de stippellijntjes ook omdat ze dat zag bij 'lacht' dus wat ze verwachtte dat er smileys waren klopt ook. Ze gaf aan dat de smiley met de koe en sla grappig is maar wel overbodig en geen toegevoegde waarde heeft. 
+
+<img width="600" alt="nonsense" src="https://user-images.githubusercontent.com/60745348/115707562-3c1a8380-a36f-11eb-8692-110189073d5a.png">
 
 ## Toon/acties
 
