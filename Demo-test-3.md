@@ -1,6 +1,6 @@
-# Wat ik wil testen:
+# Wat ik wil testen 🤓:
 
-## Aannames/ideeën:
+## Aannames/ideeën 🎬:
 - Een inhoudsopgave is prettig om een transcript te lezen en sneller te navigeren.
 - Interactie:
    - links met een hover en preview is fijn
@@ -10,11 +10,11 @@
 - Emotie toon goed over laten komen door middel van de nadruk op woorden door die woorden dik gedrukt/italic te maken
 - Acties in andere vormgeving blokken dan tekst (net zoals de intro tune) voor beter overzicht
 
-# Demo:
+# Demo 💻:
 
 Bekijk gehele demo [hier](https://sanneduinkerx.github.io/human-centered-design-2021/podcast-test2/index.html).
 
-## Inhoudsopgave
+## Inhoudsopgave 📋
 
 Ik zag eerder al bij bijvoorbeeld de books IOS app dat daar gebruik gemaakt wordt van een lijst van content zodat je in een oog opslag ziet wat er allemaal in het boek staat en snel kunt navigeren.
 
@@ -26,7 +26,7 @@ Ik heb dit uitgewerkt in de demo om met Darice te testen:
 
 Wat ik graag wil testen is of Darice een inhoudsopgave uberhaupt fijn vind of dat het juist vervelend is.
 
-## Interactie
+## Interactie 👾
 Bij de interactie had ik meerdere ideeën om de transcript minder 'saai' over te laten komen. 
 
 Overview:
@@ -34,7 +34,7 @@ Overview:
 
 De ondergestreepte en dikgedrukte woorden en links zijn interactief.
 
-### nonsense
+### nonsense 🤪
 
 Als eerste had ik wat nonsense toegepast, om te kijken of Darice dat een een leuk detail vind. En om een soort verassing in de site te verstoppen.
 <img width="800" alt="surprise" src="https://user-images.githubusercontent.com/60745348/115706915-72a3ce80-a36e-11eb-8330-bd9b794b864d.png">
@@ -45,22 +45,21 @@ Ik heb ook bij grappige of sarcastische zinnen in de podcast er emojis achter ge
 
 <img width="800" alt="nonsense" src="https://user-images.githubusercontent.com/60745348/115707562-3c1a8380-a36f-11eb-8692-110189073d5a.png">
 
-
-### Links
+### Links 🔗
 
 Als je met je muis over een link gaat wordt er een afbeelding getoond als preview, zodat je al weet hoe iets eruit ziet als het bijvoorbeeld een boek is, als je alleen de afbeelding wilt bekijken of je kan ook op de link klikken om echt naar de website te gaan om het gehele boek te bekijken:
 
 <img width="800" alt="link+afb" src="https://user-images.githubusercontent.com/60745348/115718929-e6000d00-a37b-11eb-83af-9ad6a764d9a1.png">
 <img width="800" alt="gerecht" src="https://user-images.githubusercontent.com/60745348/115718947-e8fafd80-a37b-11eb-97f6-886c27ecc089.png">
 
-### Emoties
+### Emoties 😀
 
 Als extra toevoeging als iemand bijvoorbeeld lacht kan je over een tekst met gestippelde onderlijn hoveren en verschijnen er smileys:
 
 <img width="700" alt="lacht" src="https://user-images.githubusercontent.com/60745348/115719144-19db3280-a37c-11eb-9ef9-406ebfdf58bc.png">
 <img width="700" alt="he huh" src="https://user-images.githubusercontent.com/60745348/115719155-1ba4f600-a37c-11eb-8272-44abfc1373bd.png">
 
-### Producten/dingen/persoon in podcast
+### Producten/dingen/persoon in podcast 💬
 
 Als er wordt gepraat over een bepaald product of een gast dan is het woord dik gedrukt en kun je met je muis overheen. Dit geeft dan een afbeelding van het product waar ze het over hebben zodat je begrijpt waar ze het over hebben of er een beeld bij hebt. 
 
@@ -76,7 +75,7 @@ Als er wordt gepraat over een bepaald product of een gast dan is het woord dik g
 - Een link: link naar boek/website/gerecht etc, met preview afbeelding.
 
 
-## Toon/acties
+## Toon/acties 🎬
 
 Om de toon/nadruk op woorden proberen aan te geven. Om het verschil per persoon te laten zien hoe gepraat wordt, heb ik woorden waar nadruk op wordt gelegd schijn en dik gedrukt gemaakt:
 
