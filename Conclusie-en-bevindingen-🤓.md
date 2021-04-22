@@ -7,7 +7,7 @@ Deze week was een interessante test met Darice en ik heb er veel uit kunnen hale
 - Bij het testen van de interacties zag je de **enthousiasme** bij Darice en dat was leuk om te zien en ik was ook blij dat ze het een leuk ontwerp vond. 
 - Ik had **nonsense** toegepast en dat vond Darice wel grappig maar gaf dan aan dat het meer een **gimmick** is. Hier merkte ik heel erg dat Darice meteen in designer modes gaat om na te denken of het een toevoeging heeft. Dat loslaten is **soms lastig**. Maar ik merkte wel dat ze het wel leuk vond om meer van de grapjes er tussen uit te zoeken.
 - bij * lacht * een bescheiden smiley dat echt **past bij de emotie** van de persoon in podcast en liefst 1tje erna niet ervoor.
-- Bij de interactie met preview van bepaalde besproken producten vond Darice handig en ze gaf aan dat dit ook tijd scheelt als je het anders zou moeten opzoeken. 
+- Bij de interactie met preview van bepaalde **besproken producten** vond Darice handig en ze gaf aan dat dit ook **tijd scheelt** als je het anders zou moeten opzoeken. 
 - De nadruk in berichten vond Darice duidelijk.
 - **Acties** binnen een bericht, ander lettertype en light font weight om verschil te maken met de rest van de tekst. 
 - Darice snapte de krekels emojis niet als stilte, dus iets anders op verzinnen, zoals [silence]. of * silence *. 
