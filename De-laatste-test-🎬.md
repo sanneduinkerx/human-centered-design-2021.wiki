@@ -19,8 +19,8 @@ Ik vertel kort wat ik hier gemaakt heb en dat er verschillende interacties verst
 Als eerste drukt ze op de intro tune. Die vind Darice wel leuk en grappig, maar ze geeft aan dat het meer een gimmick is. Ze gaf wel aan dat de interactie bij de intro tune handig kan zijn om bijvoorbeeld de lyrics aan te geven als de tune tekst bevat. 
 
 <img width="600" alt="surprise" src="https://user-images.githubusercontent.com/60745348/115706915-72a3ce80-a36e-11eb-8330-bd9b794b864d.png">
+<img width="600" alt="nonsense surprise" src="https://user-images.githubusercontent.com/60745348/115739019-ddb0cd80-a38d-11eb-8091-f8a2b0f319c6.png">
 
-<img width="600" alt="nonsense surprise" src="https://user-images.githubusercontent.com/60745348/115706922-746d9200-a36e-11eb-95ee-e336ba053fb7.png">
 
 ### De link - boek Carmen
 
@@ -28,7 +28,7 @@ Als volgende test ze de link. Ze zegt ook meteen, oh ja dit is leuk, zodra ze de
 
 <img width="600" alt="link+afb" src="https://user-images.githubusercontent.com/60745348/115718929-e6000d00-a37b-11eb-83af-9ad6a764d9a1.png">
 
-[img van link naar bol.com]
+<img width="600" alt="Screenshot 2021-04-22 at 17 10 40" src="https://user-images.githubusercontent.com/60745348/115738817-b35f1000-a38d-11eb-8d12-cddedbcf7025.png">
 
 ### Emotie interactie
 Ze vind het ook leuk dat bij emoties dan interactie is en de emojis toont bij de emotie zodra je er dan overheen hovert. 
@@ -72,15 +72,26 @@ Ze hovert ook meteen over het stukje 'ook alleen dat koeien groente eten?', dat 
 
 ## Toon/acties
 
-Laatste test:
-Even doorheen gaan gaat darice
-Het is duidelijk dat de nadruk op de woorden worden gelegd
-Ademt diep in: ander lettertype wel sterretjes niet dik niet heel verschillend maar is een actie dus anders
-Ziet background stopt
-Zegt duidelijk duidelijk.
-Carmen lacht bescheiden vind ze goed.
-Kijkt bij krekels daar raak ik darice kwijt. Snapte ze niet, iets anders op bedenken.
-Verder heel duidelijk allemaal.
-Darice vind het heel leuk vertelt ze en zei ook voor de grap, moet je even de mensen van Damn Honey mailen met een screenshot om dit te laten zien.
+Darice scrolled rustig door de transcript heen nadat ik kort heb uitgelegd en ze de beschrijving heeft gelezen.
+Dan vraagt ze: 'Als ik het goed begrijp als de persoon praat, wordt er nadruk gelegd op het schijn gedrukte woord?'. Dus ze begrijpt wat de dik gedrukte woorden zijn. Ze vind het duidelijk wat ik bedoel met de schijn gedrukte woorden. 
+
+Daarna geeft ze wel aan dat als er een actie is zoals * ademt diep in * binnen de tekst, een ander lettertype kan zijn om beter onderscheid te maken. En ook niet dik gedrukt. Het hoeft niet heel verschillend maar bijvoorbeeld ander lettertype. Omdat het eerder een actie is dan praten.
+
+<img width="673" alt="Screenshot 2021-04-22 at 17 24 45" src="https://user-images.githubusercontent.com/60745348/115741070-b4913c80-a38f-11eb-832c-8bc6d1d87857.png">
+
+Ze scrolled verder en zegt tijdens 'duidelijk, duidelijk'. Ze ziet ook het stukje 'background music stops', en denkt oh ja en scrolled snel weer omhoog om te checken waar het begin. Observatie, misschien nog meer naar kijken maar ze vond het wel duidelijk. 
+
+<img width="673" alt="Screenshot 2021-04-22 at 17 24 50" src="https://user-images.githubusercontent.com/60745348/115741076-b5c26980-a38f-11eb-8b29-dece483c8376.png">
+
+Het blokje * carmen lacht bescheiden * vind ze ook goed, dit geeft ze ook meteen aan. 
+
+<img width="452" alt="scenes 2" src="https://user-images.githubusercontent.com/60745348/115741213-d4286500-a38f-11eb-9340-8764bd00b813.png">
+
+Bij het stukje tekst * 🦗...🦗 * snapt Darice het niet. En dat geeft ze ook aan met 'je raakt me hier kwijt'. Ik leg dan kort uit dat ik daar een korte stilte mee bedoel. Maar dat begreep Darice niet dus daar moet ik dan even iets anders op verzinnen. 
+
+<img width="449" alt="krekel" src="https://user-images.githubusercontent.com/60745348/115741289-e5717180-a38f-11eb-9620-9a28bf369988.png">
+
+Verder geeft ze aan dat de rest heel duidelijk is. Op het einde van de test geeft ze aan dat ze het erg leuk vind en dat ik voor de grap Damn, Honey de podcast moet mailen met dit ontwerp. Dat vond ik erg leuk om te horen en ben heel blij dat Darice het een leuk ontwerp vind.
+Verder heel duidelijk allemaal. ik merk tijdens het testen dat ze het leuk vind om te testen, uit te zoeken wat werkt en niet, en mee te experimenteren.
 
 # Andere demo's
