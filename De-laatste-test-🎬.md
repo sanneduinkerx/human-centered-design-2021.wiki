@@ -92,16 +92,20 @@ Bij het stukje tekst * 🦗...🦗 * snapt Darice het niet. En dat geeft ze ook 
 <img width="449" alt="krekel" src="https://user-images.githubusercontent.com/60745348/115741289-e5717180-a38f-11eb-9620-9a28bf369988.png">
 
 Verder geeft ze aan dat de rest heel duidelijk is. Op het einde van de test geeft ze aan dat ze het erg leuk vind en dat ik voor de grap Damn, Honey de podcast moet mailen met dit ontwerp. Dat vond ik erg leuk om te horen en ben heel blij dat Darice het een leuk ontwerp vind.
-Verder heel duidelijk allemaal. ik merk tijdens het testen dat ze het leuk vind om te testen, uit te zoeken wat werkt en niet, en mee te experimenteren.
+Verder heel duidelijk allemaal. ik merk tijdens het testen dat ze het leuk vind om te testen, uit te zoeken wat werkt en niet, en mee te experimenteren. Aan het einde van alle demo's gaf ze aan dat ze erg tevreden was over alle prototypes en ze zegt dat we meer hebben gedaan dan ze had verwacht. Ze heeft veel leuke dingen gezien. Ze zegt dat ze graag het eindresultaat wilt zien dus als het product klaar is dan naar Darice mailen. 
 
 # Andere demo's
 
 ## Podcast
 - Bij stan kon Darice kiezen welke emojis ze vond passen bij welke emoties, en ze gaf 3 emoties aan die ze dan belangrijk vond en vulde dat als volgt in: blij: 😀, geirriteerd: 😡, geschokt: 😕. En gaf aan dat 3 belangrijkste emojis ook ligt aan het onderwerp waarover gepraat wordt. Dus als het over ziekte gaat, bedroefd en bang of bij politiek boos of geschokt. 
 - Nathan gebruikte gifjes om emotie aan te geven, Darice gaf aan dat ze helemaal blij wordt van gifjes.
-- 
+- Nathan testte ook op stiltes, en darice gaf aan dat animatie/beeld leuk is maar eronder dan alsnog wel aangeeft [silence] bijvoorbeeld voor duidelijkheid.
+- Hij vroeg aan het einde nog of het belangrijk is om de duur. van een stilte aan te geven, maar van Darice hoeft dat niet. Maar bijvoorbeeld wel 'stilte' of 'lange stilte' als het echt lang stil is. 
+- Bij Rick kon je verschillende opties kiezen maar daar koos Darice dan toch voor zelf scrollen ipv automatisch scrollen. 
+- Ze associeerde [...] als ingekorte zin terwijl dat stilte moet voorstellen.
 
 
 ## Closed Captions
 - Darice geeft bij verschillende demo's aan dat kleur met toon associëren of met emotie dat dat erg vaag is.
 - 
+
