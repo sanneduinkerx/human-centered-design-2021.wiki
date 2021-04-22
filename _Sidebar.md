@@ -26,13 +26,5 @@
 
 [Conclusie en bevindingen 🤓](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-bevindingen-%F0%9F%A4%93)
 
-## Week 4 - Uiteindelijke Concept 
 
-Concept ✏️[]()
-
-Prototype 📱[]()
-
-Onderbouwing[]()
-
-Conclusie + Reflectie 🤔[]()
 
