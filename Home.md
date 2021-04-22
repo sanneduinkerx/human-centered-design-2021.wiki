@@ -28,3 +28,10 @@ Voor het vak Human Centred Design is de opdracht om te testen, onderzoeken en pr
 
 
 ### Week 3
+***
+
+- [Voorbereiding 🔨 + Demo voor test 3 💻](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Demo-test-3)
+
+- [De laatste test 🎬](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/De-laatste-test-%F0%9F%8E%AC)
+
+- [Conclusie en bevindingen 🤓](https://github.com/sanneduinkerx/human-centered-design-2021/wiki/Conclusie-en-bevindingen-%F0%9F%A4%93)
